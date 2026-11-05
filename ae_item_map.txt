@@ -244,6 +244,10 @@ Star Dreams Piece::177000032
 出逢いのかけら::177000244
 星跡チケット・スズネー::177000245
 ラクレアと出逢う::177000246
+イルルゥと出逢う::177000247
+イスカと出逢う::177000248
+クロードと出逢う::177000249
+星跡チケット・銀朱の九尾AS::177000250
 Princess' Prayer Fragment::177900001
 Woodcutter's Fragment::177900002
 Destiny Token::177900003
@@ -512,6 +516,10 @@ Daily Lone Encounter::177900265
 Encounter Piece::177900266
 Star Trail Ticket - Suzuné::177900267
 Encounter Laclair::177900268
+Encounter Ilulu::177900269
+Encounter Isuka::177900270
+Encounter Claude::177900271
+Star Trail Ticket - Vermillion Whip AS::177900272
 Git::205000001
 Fish Medal::205000002
 Cat Medal::205000003
@@ -7244,6 +7252,7 @@ Sweet Lady Starchart::242013006
 Unut Starchart::242013007
 Atlas Starchart::242013008
 Budding Dawn Starchart::242013009
+Grim Reaper Starchart::242013010
 Dragoon Starchart::242014001
 Oberon Starchart::242014002
 Rebel Starchart::242014003
@@ -7259,6 +7268,7 @@ Proserpina Starchart::242014012
 Marishiten Starchart::242014013
 Fantasist Starchart::242014014
 Lazuli Medea Starchart::242014015
+Inarinokami Starchart::242014016
 Ullr Starchart::242015001
 Wenefica Starchart::242015011
 Epoch Maker Starchart::242015012
@@ -7536,6 +7546,7 @@ Arcturus Tome::242030425
 Proserpina Treatise::242030426
 Marishiten Treatise::242030427
 Fantasist Opus::242030428
+Inarinokami Treatise::242030429
 Minstrel Tome::242030500
 Armiger Tome::242030501
 Melodist Psalm::242030502
@@ -9167,6 +9178,8 @@ Coach Ruvi Badge Level 2::281900164
 Coach Ruvi Badge Level 3::281900165
 Coach Ruvi Badge Level 4::281900166
 Coach Ruvi Badge Level 5::281900167
+Glory Badge::281900168
+Blood Badge::281900169
 Power of Emptiness::288000001
 Power of Emptiness::288000002
 Power of Emptiness::288000003
@@ -10367,6 +10380,7 @@ Budding Dawn Proof::288300315
 Ruborensis Proof::288300316
 Pátroklos Proof::288300317
 Shadowcaster Proof::288300318
+Inarinokami Proof::288300319
 T. Geomancer Proof::288301001
 T. Aqua Ruler Proof::288301002
 T. Minstrel Proof::288301003
@@ -10687,6 +10701,7 @@ T. Budding Dawn Proof::288301320
 T. Ruborensis Proof::288301321
 T. Pátroklos Proof::288301322
 T. Shadowcaster Proof::288301323
+T. Inarinokami Proof::288301324
 Enhance Sp. Att. (Protagonist)::288302001
 Enhance Sp. Att. (Cat lover)::288302002
 Enhance Sp. Att. (Miglance Pal.)::288302003
@@ -11025,6 +11040,7 @@ E. Budding Dawn Proof::288304318
 E. Ruborensis Proof::288304319
 E. Pátroklos Proof::288304320
 E. Shadowcaster Proof::288304321
+E. Inarinokami Proof::288304322
 Fated Star Proof::288309999
 High Purity Quartz::295000001
 Beautiful Horn::295000002

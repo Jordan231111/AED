@@ -1,4 +1,4 @@
-# === Tickets & Prayer Pieces (177) -- 514 items ===
+# === Tickets & Prayer Pieces (177) -- 522 items ===
 10 Allies Bundle::177900257
 10 Allies Bundle (Alterfit)::177900231
 10 Allies Bundle (Campaign)::177900137
@@ -60,6 +60,7 @@ Encounter Bertrand::177900242
 Encounter Cetie::177900151
 Encounter Cetie::177900237
 Encounter Claude::177900185
+Encounter Claude::177900271
 Encounter Dewey::177900230
 Encounter Elseal::177900248
 Encounter Eva::177900125
@@ -68,8 +69,10 @@ Encounter Ewella::177900256
 Encounter Felmina::177900219
 Encounter Hismena::177900149
 Encounter Hozuki::177900200
+Encounter Ilulu::177900269
 Encounter Iphi::177900195
 Encounter Isuka::177900134
+Encounter Isuka::177900270
 Encounter Laclair::177900268
 Encounter Lokido::177900162
 Encounter Mariel::177900159
@@ -228,6 +231,7 @@ Star Trail Ticket - Supurr Cat Day::177900203
 Star Trail Ticket - Suzuné::177900267
 Star Trail Ticket - Theodorus::177900234
 Star Trail Ticket - Twinkling Illustrator::177900250
+Star Trail Ticket - Vermillion Whip AS::177900272
 Star Trail Ticket - Violet Lancer AS::177900204
 Star Trail Ticket - Xianhua AS::177900222
 Stellar Shine Ticket::177900202
@@ -319,12 +323,15 @@ Woodcutter's Fragment::177900002
 アナベルと出逢う::177000213
 イウェラと出逢う::177000234
 イスカと出逢う::177000112
+イスカと出逢う::177000248
+イルルゥと出逢う::177000247
 イーファと出逢う::177000239
 ウェネーフィカと出逢う::177000240
 エニと出逢う::177000173
 エルシールと出逢う::177000226
 エヴァと出逢う::177000103
 クロードと出逢う::177000163
+クロードと出逢う::177000249
 シェイネと出逢う::177000091
 シェイネと出逢う::177000218
 シオンと出逢う::177000086
@@ -462,6 +469,7 @@ Woodcutter's Fragment::177900002
 星跡チケット・煌々の画人::177000228
 星跡チケット・紫装の槍使いAS::177000182
 星跡チケット・花咲の姫君AS::177000192
+星跡チケット・銀朱の九尾AS::177000250
 星跡チケット・高踏の妖猫::177000179
 時の囁きのしおり::177000070
 時の囁きのしおり::177000099
@@ -7186,7 +7194,7 @@ Young Red Laika Trio::241900568
 Yummy Small Fish::241000106
 Zomas Driver::241900556
 
-# === Class Records (242) -- 459 items ===
+# === Class Records (242) -- 462 items ===
 ???::242031501
 A.Murakumo Starchart::242012014
 Abyss Liberator Treatise::242030117
@@ -7374,6 +7382,7 @@ Gratinel Psalm::242030703
 Gratinel Starchart::242017008
 Gray Hound Tome::242030609
 Griffin Lance Tome::242020400
+Grim Reaper Starchart::242013010
 Grim Reaper Tome::242030303
 Grimoire Tome::242030110
 Harmonia Treatise::242030416
@@ -7400,6 +7409,8 @@ Hunyuan Laojun Treatise::242030055
 Hypnotist Treatise::242030006
 Högni Starchart::242010004
 Högni Treatise::242030041
+Inarinokami Starchart::242014016
+Inarinokami Treatise::242030429
 Indra Starchart::242012024
 Indra Tome::242030212
 Inspector Starchart::242013005
@@ -8492,7 +8503,7 @@ WARNING_ACCOUNT_CORRUPTION_Waterhold Jewel::279002114
 WARNING_ACCOUNT_CORRUPTION_Wave Jellyfish Fur::279002112
 WARNING_ACCOUNT_CORRUPTION_Wind Crystal::279002013
 
-# === Stat Badges (281) -- 713 items ===
+# === Stat Badges (281) -- 715 items ===
 [Default]::281000001
 Acute Drill Badge::281900121
 All Attack Badge::281900005
@@ -8514,6 +8525,7 @@ Bind Resistance Badge::281747420
 Bind Resistance Badge::281747425
 Bind Resistance Badge::281747430
 Bind Resistance Badge::281748411
+Blood Badge::281900169
 Blood Barrier Badge::281900115
 Blunt Resistance Badge::281723303
 Blunt Resistance Badge::281723304
@@ -8663,6 +8675,7 @@ Freeze Resistance Badge::281749302
 Galaxy Badge::281900126
 Giant's Badge::281900007
 Glass Badge::281900096
+Glory Badge::281900168
 Grand Sage Badge::281900014
 Gust Fists Badge::281900160
 Heat Blast Badge::281900067
@@ -9207,7 +9220,7 @@ Winged One Badge::281900076
 Wisdom Badge::281900095
 Wyrmkiller Badge::281900072
 
-# === Proofs / Power-of-X (288) -- 1859 items ===
+# === Proofs / Power-of-X (288) -- 1862 items ===
 A.Murakumo Proof::288300255
 Abyss Liberator Proof::288300116
 Abyssal Devotee Proof::288300087
@@ -9508,6 +9521,7 @@ E. Hypnotist Proof::288304023
 E. Högni Proof::288304235
 E. Ice Doll Proof::288304244
 E. Ice Flower Proof::288304154
+E. Inarinokami Proof::288304322
 E. Indra Proof::288304087
 E. Initiator Proof::288304209
 E. Inspector Proof::288304031
@@ -9906,6 +9920,7 @@ Hypnotist Proof::288300023
 Högni Proof::288300240
 Ice Doll Proof::288300249
 Ice Flower Proof::288300153
+Inarinokami Proof::288300319
 Indra Proof::288300089
 Infernal Power of Pain::288009201
 Infernal Rebel's Power::288001212
@@ -10752,6 +10767,7 @@ T. Hypnotist Proof::288301023
 T. Högni Proof::288301237
 T. Ice Doll Proof::288301246
 T. Ice Flower Proof::288301156
+T. Inarinokami Proof::288301324
 T. Indra Proof::288301089
 T. Initiator Proof::288301211
 T. Inspector Proof::288301031
