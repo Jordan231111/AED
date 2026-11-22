@@ -1,4 +1,4 @@
-# === Tickets & Prayer Pieces (177) -- 522 items ===
+# === Tickets & Prayer Pieces (177) -- 530 items ===
 10 Allies Bundle::177900257
 10 Allies Bundle (Alterfit)::177900231
 10 Allies Bundle (Campaign)::177900137
@@ -7,6 +7,7 @@
 1日1回ひとたびの出逢い::177000205
 1日1回ひとたびの出逢い::177000231
 1日1回ひとたびの出逢い::177000243
+1日1回ひとたびの出逢い::177000254
 3rd Anniversary Drop::177900053
 5-Star Guar. Ticket::177900107
 5-Star Guaranteed 10 Allies Bundle::177900258
@@ -40,6 +41,7 @@ Daily Lone Encounter::177900215
 Daily Lone Encounter::177900226
 Daily Lone Encounter::177900253
 Daily Lone Encounter::177900265
+Daily Lone Encounter::177900276
 Day 3000 Star Trail Drop::177900155
 Destiny Token::177900003
 Destiny Token::177900012
@@ -109,6 +111,7 @@ Encounter Wenefica::177900262
 Encounter Yipha (Aoife)::177900261
 Encounter Yuna::177900117
 Encounter Yuna::177900244
+Encounter Zeviro::177900273
 First Ticket::177000002
 First Ticket::177900254
 Fragarach Star Trail Drop::177900189
@@ -223,10 +226,12 @@ Star Trail Ticket - Jillfunny AS::177900255
 Star Trail Ticket - Jorna::177900251
 Star Trail Ticket - Kuchinawa AS::177900217
 Star Trail Ticket - Lovinia AS::177900199
+Star Trail Ticket - Mazrika AS::177900274
 Star Trail Ticket - Melpiphia AS::177900218
 Star Trail Ticket - Moonlight Flower AS::177900228
 Star Trail Ticket - Noble Blossom AS::177900214
 Star Trail Ticket - Noble Specturr::177900201
+Star Trail Ticket - Rasz::177900275
 Star Trail Ticket - Supurr Cat Day::177900203
 Star Trail Ticket - Suzuné::177900267
 Star Trail Ticket - Theodorus::177900234
@@ -340,6 +345,7 @@ Woodcutter's Fragment::177900002
 シュゼットと出逢う::177000219
 セティーと出逢う::177000129
 セティーと出逢う::177000215
+ゼヴィーロと出逢う::177000251
 チルリルと出逢う::177000158
 チルリルと出逢う::177000224
 ツキハと出逢う::177000064
@@ -461,8 +467,10 @@ Woodcutter's Fragment::177900002
 星跡チケット・テオドロス::177000212
 星跡チケット・ハヴォック::177000198
 星跡チケット・フラムラピスES::177000189
+星跡チケット・マツリカAS::177000252
 星跡チケット・メルピピアAS::177000196
 星跡チケット・ヨルナ::177000229
+星跡チケット・ラズ::177000253
 星跡チケット・ラビナAS::177000177
 星跡チケット・昏蝕の夢魔::177000184
 星跡チケット・月華の令嬢AS::177000204
@@ -680,7 +688,7 @@ Solid Fuel::209000001
 Super Alloy Arm::209000108
 Super Alloy Drill::209000103
 
-# === Weapons (211) -- 2895 items ===
+# === Weapons (211) -- 2918 items ===
 ???::211079081
 Absorber α::211990011
 Absorber β::211990021
@@ -2130,6 +2138,28 @@ Illusion Speed::211010512
 Illusion Staff::211000401
 Illusion Staff::211000402
 Ilulu's Scythe::211090180
+Implacable::211035101
+Implacable::211035102
+Implacable::211035103
+Implacable::211035104
+Implacable::211035105
+Implacable::211035106
+Implacable::211035107
+Implacable::211035108
+Implacable::211035109
+Implacable::211035110
+Implacable::211035111
+Implacable::211039121
+Implacable::211039122
+Implacable::211039123
+Implacable::211039124
+Implacable::211039125
+Implacable::211039126
+Implacable::211039127
+Implacable::211039128
+Implacable::211039129
+Implacable::211039130
+Implacable::211039131
 Indomitable Ax::211030311
 Indomitable Bow::211050301
 Indomitable Fists::211060301
@@ -3575,6 +3605,7 @@ Zephyranthos::211009168
 Zephyranthos::211009169
 Zephyranthos::211009170
 Zephyranthos::211009171
+Zeviro Ax::211090650
 イヅナ演出用扇::211090550
 
 # === Accessories (217) -- 576 items ===
@@ -7194,7 +7225,7 @@ Young Red Laika Trio::241900568
 Yummy Small Fish::241000106
 Zomas Driver::241900556
 
-# === Class Records (242) -- 462 items ===
+# === Class Records (242) -- 466 items ===
 ???::242031501
 A.Murakumo Starchart::242012014
 Abyss Liberator Treatise::242030117
@@ -7241,6 +7272,7 @@ Areth's Diamond Tome::242031401
 Aristocrat Treatise::242030418
 Armiger Starchart::242015017
 Armiger Tome::242030501
+Asphodelos Tome::242030058
 Assassin's Fist Tome::242020600
 Asura Tome::242020200
 Athena Codex::242030417
@@ -7300,6 +7332,7 @@ Cybele Treatise::242030016
 Daikokuten Opus::242030134
 Daikokuten Starchart::242011011
 Dark Knight Tome::242020101
+Demon Reaper Starchart::242013011
 Demon Reaper Tome::242030308
 Detective Starchart::242011010
 Detective Tome::242030133
@@ -7564,6 +7597,8 @@ Sakuya-bime Treatise::242030424
 Sanctus Tome::242030708
 Sand Spirit Starchart::242016013
 Sarashinahime Treatise::242030213
+Sariel Starchart::242013012
+Sariel Treatise::242030329
 Sayorihime Treatise::242030024
 Seele Gnade Treatise::242030020
 Shadow Lord Tome::242030605
@@ -9220,7 +9255,7 @@ Winged One Badge::281900076
 Wisdom Badge::281900095
 Wyrmkiller Badge::281900072
 
-# === Proofs / Power-of-X (288) -- 1862 items ===
+# === Proofs / Power-of-X (288) -- 1866 items ===
 A.Murakumo Proof::288300255
 Abyss Liberator Proof::288300116
 Abyssal Devotee Proof::288300087
@@ -9286,6 +9321,7 @@ Areadbhar Proof::288300106
 Areth's Diamond Proof::288300078
 Aristocrat Proof::288300172
 Armiger Proof::288300028
+Asphodelos Proof::288300321
 Athena Proof::288300162
 Atlas Proof::288300285
 Avesta Proof::288300174
@@ -9635,6 +9671,7 @@ E. Sakuya-bime Proof::288304267
 E. Sanctus Proof::288304121
 E. Sand Spirit Proof::288304316
 E. Sarashinahime Proof::288304089
+E. Sariel Proof::288304326
 E. Sayorihime Proof::288304128
 E. Scholarking Proof::288304219
 E. Seele Gnade Proof::288304112
@@ -10491,6 +10528,7 @@ Sakuya-bime Proof::288300269
 Sanctus Proof::288300119
 Sand Spirit Proof::288300313
 Sarashinahime Proof::288300091
+Sariel Proof::288300320
 Sayorihime Proof::288300126
 Scholarking Proof::288300215
 Scientific Authority::288303014
@@ -10877,6 +10915,7 @@ T. Sakuya-bime Proof::288301269
 T. Sanctus Proof::288301123
 T. Sand Spirit Proof::288301318
 T. Sarashinahime Proof::288301091
+T. Sariel Proof::288301328
 T. Sayorihime Proof::288301130
 T. Scholarking Proof::288301221
 T. Seele Gnade Proof::288301114
@@ -11243,7 +11282,7 @@ Toy Duck::450000040
 Wood Piece::450000027
 Wreath::450000034
 
-# === Hats & Headgear (452) -- 293 items ===
+# === Hats & Headgear (452) -- 296 items ===
 3 Colored Balloons::452060005
 Adameowtium Stache::452040009
 Akane-style Gorget::452050052
@@ -11355,6 +11394,7 @@ Hismena-style Headband::452010062
 Homemade Sandwich::452060014
 Honey Spoon::452040006
 Horned Hood::452010025
+Hozuki-style Haori::452060090
 Hunter Cape::452060022
 Hunter's Cap::452020011
 Hunter's Collar::452050085
@@ -11400,6 +11440,7 @@ Magician's Hat::452020001
 Mariel-style Hat::452010015
 Mariel-style Mantle::452060015
 Melina-style Band::452010016
+Meowchant's Necklace::452050086
 Meowcorem::452060013
 Meowgatory Scythe::452040012
 Mighty Style Muffler::452050023
@@ -11520,6 +11561,7 @@ Training Blade::452040029
 Training Catanya::452040022
 Transformed Myrus Doll::452060067
 Treasure Chest::452060009
+Tricky Wisps::452010078
 Tricorne with Eye Patch::452010063
 Tsukiha Collar::452050041
 Twilight Kitty Can Opener::452060071

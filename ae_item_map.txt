@@ -248,6 +248,10 @@ Star Dreams Piece::177000032
 イスカと出逢う::177000248
 クロードと出逢う::177000249
 星跡チケット・銀朱の九尾AS::177000250
+ゼヴィーロと出逢う::177000251
+星跡チケット・マツリカAS::177000252
+星跡チケット・ラズ::177000253
+1日1回ひとたびの出逢い::177000254
 Princess' Prayer Fragment::177900001
 Woodcutter's Fragment::177900002
 Destiny Token::177900003
@@ -520,6 +524,10 @@ Encounter Ilulu::177900269
 Encounter Isuka::177900270
 Encounter Claude::177900271
 Star Trail Ticket - Vermillion Whip AS::177900272
+Encounter Zeviro::177900273
+Star Trail Ticket - Mazrika AS::177900274
+Star Trail Ticket - Rasz::177900275
+Daily Lone Encounter::177900276
 Git::205000001
 Fish Medal::205000002
 Cat Medal::205000003
@@ -2060,6 +2068,17 @@ Sin Divider::211035008
 Sin Divider::211035009
 Sin Divider::211035010
 Sin Divider::211035011
+Implacable::211035101
+Implacable::211035102
+Implacable::211035103
+Implacable::211035104
+Implacable::211035105
+Implacable::211035106
+Implacable::211035107
+Implacable::211035108
+Implacable::211035109
+Implacable::211035110
+Implacable::211035111
 Abyss Eater::211039001
 Abyss Eater::211039002
 Abyss Eater::211039003
@@ -2127,6 +2146,17 @@ Shifu Chakram::211039108
 Shifu Chakram::211039109
 Shifu Chakram::211039110
 Shifu Chakram::211039111
+Implacable::211039121
+Implacable::211039122
+Implacable::211039123
+Implacable::211039124
+Implacable::211039125
+Implacable::211039126
+Implacable::211039127
+Implacable::211039128
+Implacable::211039129
+Implacable::211039130
+Implacable::211039131
 Lance [Default]::211040000
 Iron Spear::211040011
 Sheath Spear::211040021
@@ -3423,6 +3453,7 @@ Sword of the Hero::211090600
 Thillelille NS Duel Blade::211090610
 Iphi's Gun::211090620
 Blessing Render::211090640
+Zeviro Ax::211090650
 Absorber α::211990011
 Absorber β::211990021
 Absorber Γ::211990031
@@ -7253,6 +7284,8 @@ Unut Starchart::242013007
 Atlas Starchart::242013008
 Budding Dawn Starchart::242013009
 Grim Reaper Starchart::242013010
+Demon Reaper Starchart::242013011
+Sariel Starchart::242013012
 Dragoon Starchart::242014001
 Oberon Starchart::242014002
 Rebel Starchart::242014003
@@ -7415,6 +7448,7 @@ Aether Treatise::242030054
 Hunyuan Laojun Treatise::242030055
 Rad. Chrysanth Treatise::242030056
 Shadowcaster Tome::242030057
+Asphodelos Tome::242030058
 Paladin Tome::242030100
 Arc Knight Tome::242030101
 Dragon Bearer Psalms::242030102
@@ -7517,6 +7551,7 @@ Sweet Lady Treatise::242030325
 Unut Codex::242030326
 Atlas Tome::242030327
 Budding Dawn Tome::242030328
+Sariel Treatise::242030329
 Dragoon Tome::242030400
 Agent Tome::242030401
 Butterfly Warrior Treatise::242030402
@@ -10381,6 +10416,8 @@ Ruborensis Proof::288300316
 Pátroklos Proof::288300317
 Shadowcaster Proof::288300318
 Inarinokami Proof::288300319
+Sariel Proof::288300320
+Asphodelos Proof::288300321
 T. Geomancer Proof::288301001
 T. Aqua Ruler Proof::288301002
 T. Minstrel Proof::288301003
@@ -10702,6 +10739,7 @@ T. Ruborensis Proof::288301321
 T. Pátroklos Proof::288301322
 T. Shadowcaster Proof::288301323
 T. Inarinokami Proof::288301324
+T. Sariel Proof::288301328
 Enhance Sp. Att. (Protagonist)::288302001
 Enhance Sp. Att. (Cat lover)::288302002
 Enhance Sp. Att. (Miglance Pal.)::288302003
@@ -11041,6 +11079,7 @@ E. Ruborensis Proof::288304319
 E. Pátroklos Proof::288304320
 E. Shadowcaster Proof::288304321
 E. Inarinokami Proof::288304322
+E. Sariel Proof::288304326
 Fated Star Proof::288309999
 High Purity Quartz::295000001
 Beautiful Horn::295000002
@@ -11270,6 +11309,7 @@ Victory Prayer Ribbon::452010074
 Erina-style Beret::452010075
 Shannon-style Papakha::452010076
 Baruoki Guard Hat::452010077
+Tricky Wisps::452010078
 Magician's Hat::452020001
 King's Crown::452020002
 Artist's Hat::452020003
@@ -11399,6 +11439,7 @@ Bond of Sisterhood::452050082
 Fluffy Neck Warmer::452050083
 Jillfunny-style Collar::452050084
 Hunter's Collar::452050085
+Meowchant's Necklace::452050086
 Red Wrapping Cloth::452060001
 Green Wrapping Cloth::452060002
 Mini Backpack::452060003
@@ -11486,6 +11527,7 @@ Overtly Expensive Cape::452060086
 Nilva Special::452060087
 Rok Shawl::452060088
 Darunis-style Cape::452060089
+Hozuki-style Haori::452060090
 Deck 1::464000001
 Deck 2::464000002
 Deck 3::464000003
