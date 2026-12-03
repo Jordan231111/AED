@@ -252,6 +252,9 @@ Star Dreams Piece::177000032
 星跡チケット・マツリカAS::177000252
 星跡チケット・ラズ::177000253
 1日1回ひとたびの出逢い::177000254
+★5ヴィクト確定十の出逢い::177000255
+ラブリと出逢う::177000256
+星の導きチケット::177000257
 Princess' Prayer Fragment::177900001
 Woodcutter's Fragment::177900002
 Destiny Token::177900003
@@ -528,6 +531,9 @@ Encounter Zeviro::177900273
 Star Trail Ticket - Mazrika AS::177900274
 Star Trail Ticket - Rasz::177900275
 Daily Lone Encounter::177900276
+5-Star Victor Guaranteed 10 Allies Bundle::177900277
+Encounter Lovely::177900278
+Stellar Shine Ticket::177900279
 Git::205000001
 Fish Medal::205000002
 Cat Medal::205000003
@@ -657,8 +663,10 @@ Despair Relived::205000126
 Glorious Memory::205000127
 Glorious Memory::205000128
 Jewel::205000129
+Destiny Rose::205000130
 Bloody Memory::205000131
 Bloody Memory::205000132
+Technique Point::205000133
 Solid Fuel::209000001
 Atmo Pump::209000101
 Hi-Pressure Atmo Pump::209000102
@@ -868,6 +876,9 @@ Stella Parva::211000971
 Stella Parva::211000972
 Azurelight Staff::211000981
 Azurelight Staff::211000982
+False Eternity Staff::211000991
+Eternity Staff::211000992
+Eternity Staff::211000993
 Swift Staff::211002001
 Swift Staff::211002011
 Swift Staff::211002021
@@ -1350,6 +1361,15 @@ Azurelight Sword::211011112
 Severing Sword::211011121
 Chronosphere::211011131
 Ch2Severing Sword::211011141
+False Dragon Blade::211011151
+Dragon Blade::211011152
+Dragon Blade::211011153
+Asura::211011161
+Asura::211011162
+Gustave's Sword::211011171
+Kusanagi::211011181
+Kusanagi::211011182
+Trial Dagger::211011191
 Swift Sword::211012001
 Swift Sword::211012011
 Swift Sword::211012031
@@ -1661,6 +1681,8 @@ Mage Masher::211020941
 Butterfly Sword::211020951
 The Ogre::211020961
 Ultima Weapon::211020971
+Gekkabijin::211020991
+Gekkabijin::211020992
 Swift Dagger::211022001
 Swift Dagger::211022011
 Swift Dagger::211022031
@@ -2011,6 +2033,9 @@ Heavenly Ax IX::211030889
 Heavenly Ax X::211030890
 Azurelight Ax::211030891
 Azurelight Ax::211030892
+False Destroyer::211030901
+Destroyer::211030902
+Destroyer::211030903
 Swift Ax::211032001
 Swift Ax::211032011
 Swift Ax::211032031
@@ -2314,6 +2339,9 @@ Heavenly Lance VIII::211040908
 Heavenly Lance IX::211040909
 Heavenly Lance X::211040910
 Archigós Orama::211040911
+False Gae Bulg::211040931
+Gae Bulg::211040932
+Gae Bulg::211040933
 Swift Spear::211042001
 Swift Spear::211042011
 Swift Spear::211042031
@@ -2653,6 +2681,9 @@ Heavenly Bow VII::211050897
 Heavenly Bow VIII::211050898
 Heavenly Bow IX::211050899
 Heavenly Bow X::211050900
+False Starlight Bow::211050911
+Starlight Bow::211050912
+Starlight Bow::211050913
 Swift Bow::211052001
 Swift Bow::211052011
 Swift Bow::211052031
@@ -2963,6 +2994,9 @@ Libra Ma'at::211060862
 Libra Ma'at::211060863
 Azurelight Fists::211060871
 Azurelight Fists::211060872
+False Kaiser Knuckles::211060881
+Kaiser Knuckles::211060882
+Kaiser Knuckles::211060883
 Swift Glove::211062001
 Swift Glove::211062011
 Swift Glove::211062031
@@ -3300,6 +3334,9 @@ Heavenly Hammer IX::211070979
 Heavenly Hammer X::211070980
 Azurelight Hammer::211070981
 Azurelight Hammer::211070982
+False Holy Buster::211070991
+Holy Buster::211070992
+Holy Buster::211070993
 Swift Hammer::211072001
 Swift Hammer::211072011
 Swift Hammer::211072031
@@ -7200,6 +7237,21 @@ Tetsumichi Kanemeki's Secret 1::241900858
 Tetsumichi Kanemeki's Secret 2::241900859
 Tetsumichi Kanemeki's Secret 3::241900860
 Tahei Kanemeki's Secret 3::241900862
+Primeval Gene::241900866
+Stagnant Gene::241900867
+Magic Micronucleus::241900868
+Magic Nucleus::241900869
+Concentrated Magene::241900870
+Magic Eukaryon::241900871
+Mystic Lord's Permit::241900872
+Wagnas's Destiny::241900873
+Kzinssie's Destiny::241900874
+Dantarg's Destiny::241900875
+Noel's Destiny::241900876
+Rocbouquet's Destiny::241900877
+Subier's Destiny::241900878
+Bokhohn's Destiny::241900879
+Another Sandwich::241900880
 Legendary Hero Badge::241999999
 Murmur Script::242000001
 Prayer Script::242000002
@@ -7238,6 +7290,7 @@ Rad. Chrysanth Starchart::242010030
 Flame Lord Starchart::242010031
 Shadowcaster Starchart::242010032
 Divinator Starchart::242010033
+Asphodelos Starchart::242010034
 Dragon Bearer Starchart::242011001
 Oraculum Starchart::242011002
 Sacrament Starchart::242011003
@@ -7332,6 +7385,7 @@ Stormbreaker Starchart::242016012
 Sand Spirit Starchart::242016013
 Paradoxonikès Starchart::242016014
 Eureka Starchart::242016015
+Lovely Chef Starchart::242016016
 Prthivi Starchart::242017001
 Muse Starchart::242017002
 Negotiator Starchart::242017003
@@ -7345,6 +7399,7 @@ Storied Fighter Starchart::242019002
 Summer Starchart::242019003
 Faraway Fantasy Starchart::242019004
 Goddess of Dest. Starchart::242019005
+SaGa Starchart::242019006
 Druid Tome::242020001
 Warlock Tome::242020002
 Mystic Tome::242020003
@@ -7801,6 +7856,9 @@ TFB Military Rations::243000132
 Egg Tankard::243000133
 Ino's Special Bento::243000134
 Kurano's Special Bento::243000135
+Special Shrike Cream::243000136
+Wide Pirate Grub::243000137
+Hahn Nova Meat Pie::243000138
 Guiding Light (Staff)::245000001
 Guiding Light (Sword)::245000002
 Guiding Light (Katana)::245000003
@@ -9396,6 +9454,7 @@ Roiling Rebel's Power::288004249
 Almighty Pow. (Fut. Rev.)::288004250
 Almighty Pow. (Estrangement)::288004251
 Almighty Power (Scientist)::288004252
+Almighty Power (SaGa)::288004253
 Power of Sorc. Mind (Staff)::288005001
 Power of Mind (Swo.)::288005002
 Power of Mind (Kata.)::288005003
@@ -9468,6 +9527,7 @@ Power of All or Nothing::288006030
 Power of All or Nothing::288006031
 Enh. if Max HP (Clergy)::288006032
 Enh. if Max HP (Mask)::288006033
+Enh. if Max HP (Cat lover)::288006034
 Enh. Norm. Att. (Staff)::288007001
 Enh. Norm. Att. (Swo.)::288007002
 Enh. Norm. Att. (Kata.)::288007003
@@ -10739,7 +10799,11 @@ T. Ruborensis Proof::288301321
 T. Pátroklos Proof::288301322
 T. Shadowcaster Proof::288301323
 T. Inarinokami Proof::288301324
+T. The Steel Proof::288301325
+T. Half-Mystic Proof::288301326
+T. Grave Knight Proof::288301327
 T. Sariel Proof::288301328
+T. Asphodelos Proof::288301329
 Enhance Sp. Att. (Protagonist)::288302001
 Enhance Sp. Att. (Cat lover)::288302002
 Enhance Sp. Att. (Miglance Pal.)::288302003
@@ -11079,7 +11143,11 @@ E. Ruborensis Proof::288304319
 E. Pátroklos Proof::288304320
 E. Shadowcaster Proof::288304321
 E. Inarinokami Proof::288304322
+E. The Steel Proof::288304323
+E. Half-Mystic Proof::288304324
+E. Grave Knight Proof::288304325
 E. Sariel Proof::288304326
+E. Asphodelos Proof::288304327
 Fated Star Proof::288309999
 High Purity Quartz::295000001
 Beautiful Horn::295000002
@@ -12931,6 +12999,28 @@ Talk to Ruvi::565004725
 Talk to Ruvi::565004726
 Snake's Eye Stone::565004731
 Snake's Eye Stone::565004732
+Info::565004733
+Wait for Asellus::565004734
+Analyze::565004735
+Help::565004736
+Life 5::565004737
+Life 4::565004738
+Life 3::565004739
+Life 2::565004740
+Life 1::565004741
+Soldier Gimmick::565004742
+Soldier Gimmick (Used)::565004743
+Blacksmith: Safe::565004744
+Blacksmith: Caution::565004745
+Blacksmith: Danger::565004746
+Shop: Safe::565004747
+Shop: Caution::565004748
+Shop: Danger::565004749
+Downtown: Safe::565004750
+Downtown: Caution::565004751
+Downtown: Danger::565004752
+Help::565004753
+Quit::565004754
 Communications Log α-2-01::764000001
 Communications Log α-3-01::764000002
 Communications Log α-3-02::764000003

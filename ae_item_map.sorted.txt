@@ -1,4 +1,4 @@
-# === Tickets & Prayer Pieces (177) -- 530 items ===
+# === Tickets & Prayer Pieces (177) -- 536 items ===
 10 Allies Bundle::177900257
 10 Allies Bundle (Alterfit)::177900231
 10 Allies Bundle (Campaign)::177900137
@@ -19,6 +19,7 @@
 5-Star Lone Encounter (Campaign)::177900209
 5-Star Lone Encounter (Land)::177000021
 5-Star Lone Encounter (Land)::177900044
+5-Star Victor Guaranteed 10 Allies Bundle::177900277
 8.5th Star Trail Drop::177900173
 8th Anniv. C-down Star Trail Drop::177900138
 A Lone Encounter::177900252
@@ -77,6 +78,7 @@ Encounter Isuka::177900134
 Encounter Isuka::177900270
 Encounter Laclair::177900268
 Encounter Lokido::177900162
+Encounter Lovely::177900278
 Encounter Mariel::177900159
 Encounter Mariel::177900238
 Encounter Melina::177900105
@@ -243,6 +245,7 @@ Stellar Shine Ticket::177900202
 Stellar Shine Ticket::177900213
 Stellar Shine Ticket::177900220
 Stellar Shine Ticket::177900263
+Stellar Shine Ticket::177900279
 Sweet Lady Star Trail Drop::177900152
 Takeminakata Star Trail Drop::177900192
 Time Wish Spirit::177000005
@@ -311,6 +314,7 @@ Whisper of Time Token::177900121
 Whisper of Time Token::177900187
 Woodcutter's Fragment::177900002
 Étoile Star Trail Drop::177900160
+★5ヴィクト確定十の出逢い::177000255
 ★5確定ひとたびの出逢い::177000237
 ★5確定ひとたびの出逢い（CP）::177000114
 ★5確定ひとたびの出逢い（CP）::177000160
@@ -373,6 +377,7 @@ Woodcutter's Fragment::177900002
 ユーインと出逢う::177000082
 ラクレアと出逢う::177000246
 ラディカと出逢う::177000238
+ラブリと出逢う::177000256
 ラミュと出逢う::177000202
 レンリと出逢う::177000131
 レンリと出逢う::177000223
@@ -420,6 +425,7 @@ Woodcutter's Fragment::177900002
 星の導きチケット::177000191
 星の導きチケット::177000199
 星の導きチケット::177000241
+星の導きチケット::177000257
 星跡のしずく・3000Days::177000133
 星跡のしずく・8.5th::177000151
 星跡のしずく・8th CD::177000116
@@ -530,7 +536,7 @@ Woodcutter's Fragment::177900002
 第3部後編CPチケット::177000079
 運命のしずく::177000026
 
-# === Currencies & Medals (205) -- 131 items ===
+# === Currencies & Medals (205) -- 133 items ===
 Active Magic Elements::205000031
 Allcosmos Fragment::205000079
 Aqua Darkbone::205000066
@@ -571,6 +577,7 @@ Decayed Thought Leaves::205000028
 Deep Scarlet Stone::205000039
 Despair Relived::205000125
 Despair Relived::205000126
+Destiny Rose::205000130
 Dig Medal::205000043
 Dragondrop (L)::205000083
 Dragondrop (S)::205000082
@@ -652,6 +659,7 @@ Seven-Color Fragments::205000051
 SigmaPay::205000078
 Sunstruck Alabaster::205000109
 T. Black Pearls::205000038
+Technique Point::205000133
 Thank You Stone::205000015
 Time Coin::205000045
 Time Layers Force::205000020
@@ -688,7 +696,7 @@ Solid Fuel::209000001
 Super Alloy Arm::209000108
 Super Alloy Drill::209000103
 
-# === Weapons (211) -- 2918 items ===
+# === Weapons (211) -- 2947 items ===
 ???::211079081
 Absorber α::211990011
 Absorber β::211990021
@@ -881,6 +889,8 @@ Astrea Guard Ω::211990561
 Astrea Guard Ω::211990801
 Astrea Shield α::211991181
 Astrea Shield Ω::211991241
+Asura::211011161
+Asura::211011162
 Aura Dagger: Type Attack+ (S)::211018031
 Aura Sword: Type Attack+ (L)::211018061
 Ax [Default]::211030000
@@ -1563,6 +1573,8 @@ Dernier Sommeil::211009131
 Destroy Hammer::211070091
 Destroy Hammer II::211070092
 Destroy Hammer III::211070093
+Destroyer::211030902
+Destroyer::211030903
 Dexterity's Demands::211010421
 Dexterity's Demands::211010422
 Dirk's Blade::211020611
@@ -1590,6 +1602,8 @@ Domina Justi::211009228
 Domina Justi::211009229
 Domina Justi::211009230
 Domina Justi::211009231
+Dragon Blade::211011152
+Dragon Blade::211011153
 Dragon Bone Ax::211030291
 Dragon Bone Ax::211030292
 Dragon Bone Bow::211050271
@@ -1826,6 +1840,8 @@ Eternal Shield Γ::211991391
 Eternal Shield Ω::211991321
 Eternal Shield Ω::211991401
 Eternal Shield Ω::211991461
+Eternity Staff::211000992
+Eternity Staff::211000993
 Eva's Crystal::211090570
 Ex Miglance::211015001
 Ex Miglance::211015002
@@ -1866,6 +1882,13 @@ Falcon Knuckles::211060331
 Falcon Spear::211040361
 Falcon Staff::211000331
 Falcon Sword::211010391
+False Destroyer::211030901
+False Dragon Blade::211011151
+False Eternity Staff::211000991
+False Gae Bulg::211040931
+False Holy Buster::211070991
+False Kaiser Knuckles::211060881
+False Starlight Bow::211050911
 Famitsu Battleax::211030171
 Fancy Sword::211010151
 Fang Ax::211030031
@@ -1917,6 +1940,10 @@ Fugu Fists::211060361
 Fugu Fists::211060362
 Fused Tea::211070381
 Fused Tea::211070382
+Gae Bulg::211040932
+Gae Bulg::211040933
+Gekkabijin::211020991
+Gekkabijin::211020992
 Giant Hornet::211050031
 Gideon Keseph::211020521
 Gladius::211010091
@@ -1960,6 +1987,7 @@ Guardian Spear III::211040043
 Guillotine Steel::211020061
 Guillotine Steel II::211020062
 Guillotine Steel III::211020063
+Gustave's Sword::211011171
 Halberd::211040101
 Halberd II::211040102
 Halberd III::211040103
@@ -2084,6 +2112,8 @@ Hecate's Shadow::211030192
 Historic Ax::211030581
 Historic Ax::211030582
 Historic Sword::211010741
+Holy Buster::211070992
+Holy Buster::211070993
 Holy Legends::211011101
 Holy Staff::211000131
 Holy Staff II::211000132
@@ -2207,6 +2237,8 @@ Ivory Edax Staff::211000891
 Ivory Edax Sword::211010991
 Jeweled Sword::211010141
 Jeweled Sword Ⅱ::211010142
+Kaiser Knuckles::211060882
+Kaiser Knuckles::211060883
 Katana [Default]::211020000
 Katana of Cursed Time::211020511
 Katana of Echoing Abyss::211020471
@@ -2231,6 +2263,8 @@ Knuckleduster III::211060113
 Kuai Weight::211070271
 Kuai Weight::211070272
 Kukri::211010031
+Kusanagi::211011181
+Kusanagi::211011182
 Labrys::211030101
 Labrys II::211030102
 Labrys III::211030103
@@ -3207,6 +3241,8 @@ Star Crusher::211070291
 Star Crusher::211070292
 Stardream Sword::211020221
 Stardream Sword::211020222
+Starlight Bow::211050912
+Starlight Bow::211050913
 Starmade Ax::211030551
 Starmade Bow::211050501
 Starmade Fists::211060541
@@ -3382,6 +3418,7 @@ Transient Tachi::211020871
 Traveler's Bow::211050681
 Traveler's Plisse::211060661
 Traveler's Rod::211000691
+Trial Dagger::211011191
 Trident::211040111
 Trident Black::211090080
 Trident Gold::211090070
@@ -6030,7 +6067,7 @@ Random Codex Ticket::235000002
 Random Opus Ticket::235000003
 Random Treatise Ticket::235000001
 
-# === Crafting & Drop Materials (241) -- 1193 items ===
+# === Crafting & Drop Materials (241) -- 1208 items ===
 "Fruit Tree" Data Chip::241900105
 "House" Data Chip::241900102
 "Road" Data Chip::241900103
@@ -6074,6 +6111,7 @@ Ancient Cat Lithograph::241900255
 Ancient Cat Statue::241900246
 Ancient Queen's Sculpture::241900756
 Another Nectar Synthesis::241900715
+Another Sandwich::241900880
 Anti-Edaxian Ore::241900739
 Aqua Bird's Soul::241000145
 Arboreal Tear::241900243
@@ -6116,6 +6154,7 @@ Blue Glowing Orb::241900171
 Blue Plainie Key::241900479
 Blue Time Reg Drop::241000246
 Blueflame Fragment::241900055
+Bokhohn's Destiny::241900879
 Bolt Core::241900311
 Bomb Component 1::241900176
 Bomb Component 2::241900177
@@ -6359,6 +6398,7 @@ Coffin's Soul::241000156
 Colored Glass::241000221
 Combu Rice::241000175
 Compass::241000220
+Concentrated Magene::241900870
 Concert Gift Ticket::241900745
 Conductive Magnet Part::241000007
 Control Circuit::241900801
@@ -6399,6 +6439,7 @@ Curse Breaking Sickle::241000081
 Cursewood::241900146
 Curve-horn Scale::241000226
 Cute Butterfly::241000101
+Dantarg's Destiny::241900875
 Dark Light Crest::241900200
 Darkheart Ax::241900410
 Darkheart Ax II::241900418
@@ -6698,6 +6739,7 @@ Kingly Remnant::241900794
 Kite Sea-drift::241000242
 Kiyosuke's Wallet::241000091
 Kurosagi Cat::241000074
+Kzinssie's Destiny::241900874
 Labiriveria Beast Core::241900265
 Lance Hieroglyph::241900790
 Lance Model::241900807
@@ -6747,6 +6789,9 @@ Lost Delivery Map::241900310
 Magiburger::241900484
 Magiburger DX::241900485
 Magic Engine::241900574
+Magic Eukaryon::241900871
+Magic Micronucleus::241900868
+Magic Nucleus::241900869
 Magic Shell Bracelet Synthesis::241900736
 Magic Shell Necklace Synthesis::241900737
 Magic Spiral Bottle::241900752
@@ -6808,6 +6853,7 @@ Mystery Key::241900302
 Mystery Key Card::241900364
 Mystery Meat::241000202
 Mystic Ancient Cat Gem::241900251
+Mystic Lord's Permit::241900872
 Nana Crorn::241000195
 Nanaba Herb::241000014
 Nanaka Kanemeki's Secret 1::241900850
@@ -6815,6 +6861,7 @@ Nanaka Kanemeki's Secret 2::241900851
 Nanaka Kanemeki's Secret 3::241900852
 Neutralizer::241000298
 Nice-shaped Rock::241000234
+Noel's Destiny::241900876
 Odd Moss::241000169
 Ogre Cuisine Spread::241900795
 Ogre's Prayer::241900772
@@ -6858,6 +6905,7 @@ Premium Key Card::241900367
 Premium Mascot::241900239
 Pretty Flowers::241900353
 Primeval Blessing::241900133
+Primeval Gene::241900866
 Prism Dagger Blueprint::241000282
 Prism Dust::241000229
 Prism Pick Blueprint::241000284
@@ -6919,6 +6967,7 @@ Ridge Block: Hunger::241100014
 Ridge Block: Hunger::241100034
 Rinde Sardine::241000191
 Rippling Mushroom::241000210
+Rocbouquet's Destiny::241900877
 Rock Bull's Soul::241000137
 Rope::241900348
 Rough Stone::241900113
@@ -7037,6 +7086,7 @@ Spiritwood::241900145
 Square Wood Piece::241000162
 Staff Hieroglyph::241900786
 Staff Mold::241900806
+Stagnant Gene::241900867
 Star Wood Piece::241000161
 Star-mark Scrap::241000037
 Stardust Shell::241001015
@@ -7063,6 +7113,7 @@ Sturdy Logs::241900223
 Sturdy Lumber::241900114
 Sturdy Magiron::241900136
 Sturdy Timber::241900224
+Subier's Destiny::241900878
 Summit Road Issue #81::241900192
 Sunken Pocket Watch::241900285
 Super Canopy Clippers::241900168
@@ -7189,6 +7240,7 @@ Vitaldrain Beast Core::241900305
 Vitality Stone::241900561
 Vitrified Shell Glass::241900182
 Vortex Turtle's Egg::241000167
+Wagnas's Destiny::241900873
 Wandering Miu's Map::241900308
 Warm Seed::241900759
 Warped Crystal::241900798
@@ -7225,7 +7277,7 @@ Young Red Laika Trio::241900568
 Yummy Small Fish::241000106
 Zomas Driver::241900556
 
-# === Class Records (242) -- 466 items ===
+# === Class Records (242) -- 469 items ===
 ???::242031501
 A.Murakumo Starchart::242012014
 Abyss Liberator Treatise::242030117
@@ -7272,6 +7324,7 @@ Areth's Diamond Tome::242031401
 Aristocrat Treatise::242030418
 Armiger Starchart::242015017
 Armiger Tome::242030501
+Asphodelos Starchart::242010034
 Asphodelos Tome::242030058
 Assassin's Fist Tome::242020600
 Asura Tome::242020200
@@ -7478,6 +7531,7 @@ Libitina Treatise::242030309
 Lila Blitz Tome::242030306
 Lord of Spirits Record::242030114
 Lovebird Treatise::242030616
+Lovely Chef Starchart::242016016
 Lovely Chef Tome::242030606
 Lucifer Codex::242030712
 Lumberjack Psalm::242030318
@@ -7592,6 +7646,7 @@ Ruborensis Treatise::242030141
 Rune Knight Tome::242020103
 Sacrament Codex::242030127
 Sacrament Starchart::242011003
+SaGa Starchart::242019006
 Sakuya-bime Starchart::242014008
 Sakuya-bime Treatise::242030424
 Sanctus Tome::242030708
@@ -7693,7 +7748,7 @@ Yuda Opus::242030219
 Étoile Starchart::242012023
 Étoile Treatise::242030232
 
-# === Promised Fruit (ACCOUNT-CORRUPTION RISK) (243) -- 134 items ===
+# === Promised Fruit (ACCOUNT-CORRUPTION RISK) (243) -- 137 items ===
 WARNING_ACCOUNT_CORRUPTION_A Taste of Time::243000087
 WARNING_ACCOUNT_CORRUPTION_Aigre Saint-Jacques::243000042
 WARNING_ACCOUNT_CORRUPTION_Angel Snow Mochi::243000046
@@ -7749,6 +7804,7 @@ WARNING_ACCOUNT_CORRUPTION_Gran's Homemade Meal::243000113
 WARNING_ACCOUNT_CORRUPTION_Grand Fruit Parfait::243000071
 WARNING_ACCOUNT_CORRUPTION_Grilled Gecko::243000120
 WARNING_ACCOUNT_CORRUPTION_Grilled Steak::243000064
+WARNING_ACCOUNT_CORRUPTION_Hahn Nova Meat Pie::243000138
 WARNING_ACCOUNT_CORRUPTION_Hamburger Lunch::243000105
 WARNING_ACCOUNT_CORRUPTION_Handmade Meat Pie::243000123
 WARNING_ACCOUNT_CORRUPTION_Imperial Bean Soup::243000006
@@ -7810,6 +7866,7 @@ WARNING_ACCOUNT_CORRUPTION_Slow-Cooked Meat::243000010
 WARNING_ACCOUNT_CORRUPTION_Slum Fried Ti-chick::243000092
 WARNING_ACCOUNT_CORRUPTION_Soltido Flank Roast::243000093
 WARNING_ACCOUNT_CORRUPTION_Special Izana Nigiri::243000024
+WARNING_ACCOUNT_CORRUPTION_Special Shrike Cream::243000136
 WARNING_ACCOUNT_CORRUPTION_Spicy Sorjan::243000003
 WARNING_ACCOUNT_CORRUPTION_Stray-cat Custard Cake::243000119
 WARNING_ACCOUNT_CORRUPTION_Super Braised Beef Bowl::243000061
@@ -7826,6 +7883,7 @@ WARNING_ACCOUNT_CORRUPTION_Veggie Pot au Feu::243000058
 WARNING_ACCOUNT_CORRUPTION_Vermillion Mitarashi Dango::243000041
 WARNING_ACCOUNT_CORRUPTION_Warm Milk::243000062
 WARNING_ACCOUNT_CORRUPTION_Warm Veggie Pot au Feu::243000059
+WARNING_ACCOUNT_CORRUPTION_Wide Pirate Grub::243000137
 WARNING_ACCOUNT_CORRUPTION_Wild Veggie Pickle Set::243000017
 WARNING_ACCOUNT_CORRUPTION_Wrap Do Zalsa::243000009
 
@@ -9255,7 +9313,7 @@ Winged One Badge::281900076
 Wisdom Badge::281900095
 Wyrmkiller Badge::281900072
 
-# === Proofs / Power-of-X (288) -- 1866 items ===
+# === Proofs / Power-of-X (288) -- 1876 items ===
 A.Murakumo Proof::288300255
 Abyss Liberator Proof::288300116
 Abyssal Devotee Proof::288300087
@@ -9298,6 +9356,7 @@ Almighty Power (KMS)::288004235
 Almighty Power (Outlaw)::288004237
 Almighty Power (Purgatory)::288004224
 Almighty Power (Royalty)::288004222
+Almighty Power (SaGa)::288004253
 Almighty Power (Scientist)::288004252
 Almighty Power (Spicy Lover)::288004234
 Almighty Power (West)::288004219
@@ -9444,6 +9503,7 @@ E. Areadbhar Proof::288304104
 E. Areth's Diamond Proof::288304076
 E. Aristocrat Proof::288304174
 E. Armiger Proof::288304028
+E. Asphodelos Proof::288304327
 E. Athena Proof::288304164
 E. Atlas Proof::288304283
 E. Avesta Proof::288304176
@@ -9536,10 +9596,12 @@ E. Gjallarhorn Proof::288304120
 E. Golden Flower Cat Proof::288304123
 E. Grand General Proof::288304289
 E. Gratinel Proof::288304047
+E. Grave Knight Proof::288304325
 E. Gray Hound Proof::288304083
 E. Grim Reaper Proof::288304041
 E. Grimoire Proof::288304080
 E. Guide Proof::288304100
+E. Half-Mystic Proof::288304324
 E. Harmonia Proof::288304158
 E. Hastantiqua Proof::288304086
 E. Hathor Proof::288304298
@@ -9708,6 +9770,7 @@ E. Tea Maiden Proof::288304126
 E. Tentamare Proof::288304052
 E. Thanatos Proof::288304202
 E. The Renewed Proof::288304236
+E. The Steel Proof::288304323
 E. Thief Proof::288304290
 E. Thorny Woman Proof::288304184
 E. Titan Proof::288304006
@@ -9776,6 +9839,7 @@ Enh. At Low HP (Swo.)::288006012
 Enh. if Max HP (Ax)::288006004
 Enh. if Max HP (Beast)::288006027
 Enh. if Max HP (Bow)::288006006
+Enh. if Max HP (Cat lover)::288006034
 Enh. if Max HP (Clergy)::288006032
 Enh. if Max HP (Crystal)::288006025
 Enh. if Max HP (Earth)::288006022
@@ -10692,6 +10756,7 @@ T. Areadbhar Proof::288301106
 T. Areth's Diamo. Proof::288301078
 T. Aristocrat Proof::288301176
 T. Armiger Proof::288301028
+T. Asphodelos Proof::288301329
 T. Athena Proof::288301166
 T. Atlas Proof::288301285
 T. Avesta Proof::288301178
@@ -10784,10 +10849,12 @@ T. Gjallarhorn Proof::288301122
 T. Golden Flower Cat Proof::288301125
 T. Grand General Proof::288301291
 T. Gratinel Proof::288301047
+T. Grave Knight Proof::288301327
 T. Gray Hound Proof::288301085
 T. Grim Reaper Proof::288301041
 T. Grimoire Proof::288301082
 T. Guide Proof::288301102
+T. Half-Mystic Proof::288301326
 T. Harmonia Proof::288301160
 T. Hastantiqua Proof::288301088
 T. Hathor Proof::288301300
@@ -10952,6 +11019,7 @@ T. Tea Maiden Proof::288301128
 T. Tentamare Proof::288301052
 T. Thanatos Proof::288301204
 T. The Renewed Proof::288301238
+T. The Steel Proof::288301325
 T. Thief Proof::288301292
 T. Thorny Woman Proof::288301186
 T. Titan Proof::288301006
@@ -11821,7 +11889,7 @@ Green Key::564000001
 Red Key::564000003
 White Key::564000101
 
-# === Mission Items & Misc (565) -- 1168 items ===
+# === Mission Items & Misc (565) -- 1190 items ===
 1C Key::565000046
 1E Key::565000047
 1G Key::565000048
@@ -11842,6 +11910,7 @@ All Stats+::565000661
 Allwise Circle::565000199
 Allwise Circle::565000200
 Altered Ore::565000054
+Analyze::565004735
 Ancient Forest's Fragment::565000031
 Ancient Tome::565000297
 Archaeologist's Notebook::565000298
@@ -12001,6 +12070,9 @@ Battlecore G::565000437
 Battlecore S::565000438
 Binding Power::565000037
 Bird Book::565000238
+Blacksmith: Caution::565004745
+Blacksmith: Danger::565004746
+Blacksmith: Safe::565004744
 Bottle::565000296
 Brawny Points::565004671
 Brawny Points::565004672
@@ -12095,6 +12167,9 @@ Defeat the White Lie Bug!::565000076
 Defense Orb::565000095
 Discount Ticket::565000140
 Dove of Purgation::565000312
+Downtown: Caution::565004751
+Downtown: Danger::565004752
+Downtown: Safe::565004750
 Dragon Action - Claws::565000389
 Dragon Action - Claws::565000392
 Dragon Action - Claws::565000406
@@ -12203,10 +12278,13 @@ Hardshell Circle::565000207
 Hardshell Circle::565000208
 Heat Trap Lever::565000316
 Heat Trap Lever::565000327
+Help::565004736
+Help::565004753
 High-Purity Glass::565000453
 Hunter License::565000271
 ID Card::565000063
 Industrial Cutter::565000061
+Info::565004733
 Inspect::565000712
 Inspect::565004711
 Inspect::565004712
@@ -12238,6 +12316,11 @@ Lever (Forward)::565000228
 Lever (Left)::565000226
 Lever (Right)::565000227
 Lever (Up)::565000224
+Life 1::565004741
+Life 2::565004740
+Life 3::565004739
+Life 4::565004738
+Life 5::565004737
 Light Orb::565000701
 Light Seed::565000272
 Linaria::565000688
@@ -12626,6 +12709,7 @@ Pro Toto Watch::565000119
 Pulsing Seed::565000285
 PWR+ (M)::565000562
 PWR+ (S)::565000662
+Quit::565004754
 Rabbit Book::565000237
 Railgun::565004611
 Railgun::565004621
@@ -12691,6 +12775,9 @@ Shadowatch::565004702
 Sharp Scythe::565000674
 Sharp Scythe::565000678
 Shiny Seed::565000284
+Shop: Caution::565004748
+Shop: Danger::565004749
+Shop: Safe::565004747
 Short Hand::565000286
 Shovel::565000278
 Sickle Lv. 1::565000750
@@ -12856,6 +12943,8 @@ Smoke Ball::565000139
 Snake's Eye Stone::565004731
 Snake's Eye Stone::565004732
 Snow-white Ice Stone::565000025
+Soldier Gimmick::565004742
+Soldier Gimmick (Used)::565004743
 Soul Jewel::565000087
 Souvenir Pass::565000135
 Space Stabilizer::565000288
@@ -12934,6 +13023,7 @@ Unlocking Memo::565000250
 Unstable Fragments::565000265
 Valve Oil::565000268
 Vitality Orb::565000142
+Wait for Asellus::565004734
 Waning Orb::565000144
 Washbasin::565000320
 Washbasin::565000331
