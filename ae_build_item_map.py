@@ -1,40 +1,33 @@
 #!/usr/bin/env python3
-"""Pull the Another Eden item map off the device and write a sorted, categorized copy.
+"""Refresh the Another Eden item map from MuMu instance 0.
 
-Run it from anywhere -- it does everything in one shot:
-  1. `adb kill-server`, then `adb connect 127.0.0.1:5555` -- the emulator's ADB port.
-  2. `adb root` and pull the module's dump:
-        /data/data/games.wfs.anothereden/files/ae_item_map.txt
-     This is the file the "Dump item map" button in the overlay writes, so tap it in-game
-     once first. The dumper reuses the game's own name resolver, so it always auto-updates.
-  3. Parse the `EnglishName::itemId` lines, bucket them by item-id category, sort, and write
-     two files NEXT TO THIS SCRIPT:
-        ae_item_map.txt          raw pull, exactly as the device wrote it
-        ae_item_map.sorted.txt   sorted + categorized (the deliverable)
-  4. Print a category table so you can see every bucket and its count.
+Tap "Dump item map" in the overlay first. This script keeps two files next to it:
+  ae_item_map.txt   Exact module export, also used by --no-pull.
+  7huibjgkll.txt    Sorted by category and name, retaining WARNING_/DANGER_ notes.
 
-If 7huibjgkll.txt (your hand-maintained list) sits next to this script it is used only to
-carry forward WARNING_/DANGER_ annotations and to report renames -- it is never required.
-
-No RVAs, no patching here: this only reads a file the in-process dumper already produced.
+The previous 7huibjgkll.txt supplies annotations and the baseline for the change summary.
 """
 from __future__ import annotations
 
 import argparse
 import base64
+import binascii
+import json
 import re
+import shlex
 import shutil
 import subprocess
 import sys
-from collections import OrderedDict, defaultdict
+import tempfile
+from collections import defaultdict
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PACKAGE = "games.wfs.anothereden"
-PORTS = ("127.0.0.1:5555",)  # the emulator's ADB port
+MUMUTOOL = "/Applications/MuMuPlayer Pro.app/Contents/MacOS/mumutool"
 RAW_OUT = "ae_item_map.txt"
-SORTED_OUT = "ae_item_map.sorted.txt"
-HAND_FILE = "7huibjgkll.txt"
+SORTED_OUT = "7huibjgkll.txt"
+PROGRESS_FILE = "ae_item_dump_progress.tsv"
 
 # itemId prefix -> human category. 9-digit ids bucket on their first 3 digits, 10-digit ids on
 # their first 4. This order is cosmetic; output is always sorted by the numeric prefix.
@@ -99,6 +92,7 @@ CATEGORY_NAMES = {
     "2142": "Equipment Replicas",
 }
 DANGER_PREFIXES = {"243", "279"}
+DEFAULT_NOTE = "WARNING_ACCOUNT_CORRUPTION"
 NOTE_RE = re.compile(
     r"^((?:[A-Z][A-Z0-9]*_)*(?:WARNING|DANGER|DO_NOT|ACCOUNT|CORRUPTION)[A-Z0-9_]*)_(.+)$"
 )
@@ -116,160 +110,219 @@ def find_adb() -> str:
     sys.exit("adb not found on PATH or at ~/Library/Android/sdk/platform-tools/adb")
 
 
-def adb(adb_bin, *args, serial=None, text=True):
-    cmd = [adb_bin] + (["-s", serial] if serial else []) + list(args)
-    return subprocess.run(cmd, capture_output=True, text=text)
+def adb(adb_bin, *args):
+    try:
+        return subprocess.run([adb_bin, *args], capture_output=True, timeout=30)
+    except subprocess.TimeoutExpired:
+        sys.exit("ADB timed out after 30 seconds. Check MuMu instance 0.")
 
 
 def connect(adb_bin) -> str:
-    """kill-server, then connect to the first reachable emulator port; return its serial."""
-    adb(adb_bin, "kill-server")
-    adb(adb_bin, "start-server")
-    for serial in PORTS:
-        out = adb(adb_bin, "connect", serial)
-        msg = ((out.stdout or "") + (out.stderr or "")).strip()
-        if "connected to" in msg:  # matches "connected to" and "already connected to"
-            print(f"adb: {msg}")
-            return serial
-    # fall back to any already-attached device
-    out = adb(adb_bin, "devices")
-    for line in (out.stdout or "").splitlines()[1:]:
-        if "\tdevice" in line:
-            serial = line.split("\t", 1)[0]
-            print(f"adb: using attached device {serial}")
-            return serial
-    sys.exit("Could not connect to 127.0.0.1:5555 or any device. Is the emulator running?")
+    """Resolve only MuMu instance 0, even when other devices are attached."""
+    try:
+        info = subprocess.run([shutil.which("mumutool") or MUMUTOOL, "info", "0"],
+                              capture_output=True, text=True, timeout=10, check=True)
+        result = json.loads(info.stdout)
+    except (OSError, subprocess.SubprocessError, ValueError) as exc:
+        sys.exit(f"Could not query MuMu instance 0: {exc}")
+    if not isinstance(result, dict) or result.get("errcode") != 0:
+        sys.exit("MuMu could not find instance 0. Is MuMuPlayer running?")
+    device = result.get("return")
+    if not isinstance(device, dict) or device.get("index") != 0 or device.get("state") != "running":
+        sys.exit("Start MuMu instance 0 before pulling the item map.")
+    port = device.get("adb_port")
+    if type(port) is not int or not 1 <= port <= 65535:
+        sys.exit("MuMu instance 0 did not report a valid ADB port.")
+
+    serial = f"127.0.0.1:{port}"
+    out = adb(adb_bin, "connect", serial)
+    if out.returncode or b"connected to" not in out.stdout + out.stderr:
+        message = (out.stderr or out.stdout).decode(errors="replace").strip()
+        sys.exit(f"MuMu instance 0 ({serial}) unavailable: {message}")
+    print(f"adb: MuMu instance 0 at {serial}")
+    return serial
 
 
-def pull_dump(adb_bin, serial, device_file, dest: Path) -> None:
-    adb(adb_bin, "root", serial=serial)            # /data/data needs root; no-op if already root
-    adb(adb_bin, "wait-for-device", serial=serial)
-    out = adb(adb_bin, "pull", device_file, str(dest), serial=serial)
-    if out.returncode == 0 and dest.exists() and dest.stat().st_size > 0:
-        print(f"pulled {device_file} -> {dest.name} ({dest.stat().st_size} bytes)")
-        return
-    # fallback: su + base64 (binary-safe) for non-rootable adb
-    res = adb(adb_bin, "exec-out", f"su -c 'base64 {device_file}'", serial=serial, text=False)
-    if res.returncode == 0 and res.stdout:
-        dest.write_bytes(base64.b64decode(res.stdout))
-        print(f"pulled via su -> {dest.name} ({dest.stat().st_size} bytes)")
-        return
-    sys.exit(f"Failed to pull {device_file}. Tap 'Dump item map' in the overlay first, and make "
-             f"sure the emulator is rooted.\n{(out.stderr or '').strip()}")
+def pull_dump(adb_bin, serial, device_file):
+    """Fetch the map and its progress in one call. Only the map is saved locally."""
+    path = shlex.quote(device_file)
+    # Base64 survives su's newline handling. A colon cannot occur in the encoded data.
+    read = f"base64 < {path} && echo :progress:"
+    if Path(device_file).name == RAW_OUT:
+        progress = shlex.quote(str(Path(device_file).with_name(PROGRESS_FILE)))
+        read += f" && if [ -f {progress} ]; then cat {progress}; fi"
+    command = f"if [ -r {path} ]; then {read}; else su -c {shlex.quote(read)}; fi"
+    res = adb(adb_bin, "-s", serial, "exec-out", command)
+    encoded, marker, status = res.stdout.partition(b":progress:")
+    if res.returncode or not marker:
+        error = (res.stderr or res.stdout)[:300].decode(errors="replace").strip()
+        sys.exit(f"Failed to pull {device_file} from {serial}. Tap 'Dump item map' first.\n{error}")
+    try:
+        data = base64.b64decode(b"".join(encoded.split()), validate=True)
+    except binascii.Error:
+        sys.exit("Invalid transfer from MuMu. Local files preserved.")
+    if not data.endswith(b"\n"):
+        sys.exit("Empty or truncated device export. Local files preserved.")
+    return data, status.strip()
 
 
 # ---- parse / categorize --------------------------------------------------------------------
 
-def parse_map(path: Path) -> "OrderedDict[str, str]":
-    items: "OrderedDict[str, str]" = OrderedDict()
-    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
-        if not line.strip() or line.startswith("#") or "::" not in line:
+def parse_map(data: bytes, source: str) -> dict[str, str]:
+    """Reject malformed or duplicate rows before updating either file."""
+    items = {}
+    for lineno, line in enumerate(data.decode("utf-8").splitlines(), 1):
+        if not line or (line.startswith("#") and "::" not in line):
             continue
         name, _, iid = line.rpartition("::")
-        iid = iid.strip()
-        if iid.isdigit():
-            items[iid] = name.strip()
+        name, iid = name.strip(), iid.strip()
+        if not name or not iid.isascii() or not iid.isdigit() or iid.startswith("0"):
+            sys.exit(f"{source} line {lineno} is not a valid Name::id row. Local files preserved.")
+        if iid in items:
+            sys.exit(f"{source} line {lineno} repeats ID {iid}. Local files preserved.")
+        items[iid] = name
+    if not items:
+        sys.exit(f"No items in {source}. Local files preserved.")
     return items
 
 
-def parse_notes(path: Path) -> dict:
-    """From the hand file: itemId -> ALLCAPS note prefix (e.g. WARNING_ACCOUNT_CORRUPTION)."""
-    notes = {}
-    if not path.exists():
-        return notes
-    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
-        if "::" not in line:
+def check_progress(status: bytes, count: int) -> bool:
+    """The merged export can include older names. Compare against total_known."""
+    try:
+        fields = dict(line.split("\t", 1) for line in status.decode("utf-8").splitlines())
+        known = int(fields["total_known"])
+        unresolved = int(fields["unresolved"])
+        complete = int(fields["complete"])
+    except (ValueError, KeyError):
+        sys.exit(f"Invalid {PROGRESS_FILE}. Local files preserved.")
+    if known != count:
+        sys.exit(f"Received {count} items, but MuMu reports {known}. Retry after the dump finishes.")
+    if unresolved < 0 or complete != int(unresolved == 0):
+        sys.exit(f"Inconsistent {PROGRESS_FILE}. Local files preserved.")
+    if not complete:
+        print(f"Partial dump: {known} known names, {unresolved} unresolved IDs. "
+              "The module will retry those IDs.")
+    return bool(complete)
+
+
+def compare(items, previous):
+    """Recover annotations and count changes in one pass over the previous output."""
+    notes, missing, renamed = {}, [], 0
+    for iid, old in previous.items():
+        name = items.get(iid)
+        if name == old:
             continue
-        name, _, iid = line.rpartition("::")
-        m = NOTE_RE.match(name)
-        if iid.strip().isdigit() and m:
-            notes[iid.strip()] = m.group(1)
-    return notes
+        if name is None:
+            missing.append(iid)
+            continue
+        match = NOTE_RE.match(old) if "_" in old else None
+        if match:
+            # Match the exact name first so underscores in names stay out of the note.
+            if old.endswith("_" + name):
+                notes[iid] = old[:-(len(name) + 1)]
+                continue
+            notes[iid] = DEFAULT_NOTE if old.startswith(DEFAULT_NOTE + "_") else match[1]
+        renamed += 1
+    return notes, missing, renamed
 
 
-def category(iid: str) -> str:
-    return iid[:4] if len(iid) == 10 else iid[:3]
-
-
-def render(items, notes, with_headers=True) -> str:
+def render(items, notes, with_headers=True):
     buckets = defaultdict(list)
     for iid, name in items.items():
-        buckets[category(iid)].append((iid, name))
-    lines = []
-    for prefix in sorted(buckets, key=lambda p: (int(p), p)):
-        rows = sorted(buckets[prefix], key=lambda r: (r[1].lower(), r[0]))
+        prefix = iid[:4] if len(iid) == 10 else iid[:3]
+        buckets[prefix].append((iid, name))
+
+    lines, counts = [], {}
+    for prefix in sorted(buckets, key=int):
+        rows = buckets[prefix]
+        rows.sort(key=lambda row: (row[1].lower(), row[0]))
+        counts[prefix] = len(rows)
         if with_headers:
-            label = CATEGORY_NAMES.get(prefix, f"Uncategorized ({prefix})")
+            label = CATEGORY_NAMES.get(prefix, "Uncategorized")
             lines.append(f"# === {label} ({prefix}) -- {len(rows)} items ===")
+        default_note = DEFAULT_NOTE if prefix in DANGER_PREFIXES else None
         for iid, name in rows:
-            note = notes.get(iid)
-            if note is None and category(iid) in DANGER_PREFIXES:
-                note = "WARNING_ACCOUNT_CORRUPTION"
+            note = notes.get(iid, default_note)
             lines.append(f"{note}_{name}::{iid}" if note else f"{name}::{iid}")
-        lines.append("")  # blank line between categories (matches the hand-file layout)
-    return "\n".join(lines).rstrip("\n") + "\n"
+        lines.append("")
+    return "\n".join(lines).encode("utf-8"), counts
 
 
-def print_summary(items, notes, hand_items):
-    buckets = defaultdict(int)
-    for iid in items:
-        buckets[category(iid)] += 1
-    print(f"\nitems: {len(items)}   categories: {len(buckets)}")
+def print_summary(counts, total, previous_count, missing, renamed):
+    print(f"\nitems: {total}   categories: {len(counts)}")
     print(f"{'prefix':<7}{'count':>7}  category")
-    for prefix in sorted(buckets, key=lambda p: (int(p), p)):
-        label = CATEGORY_NAMES.get(prefix, "Uncategorized")
-        new = "" if prefix in CATEGORY_NAMES else "   <-- NEW prefix, name me in CATEGORY_NAMES"
+    for prefix, count in counts.items():
+        label = CATEGORY_NAMES.get(prefix, "Uncategorized   <-- NEW prefix")
         flag = " [!] " if prefix in DANGER_PREFIXES else "   "
-        print(f"{prefix:<7}{buckets[prefix]:>7}{flag}{label}{new}")
-    if hand_items:
-        new_ids = set(items) - set(hand_items)
-        hand_only = set(hand_items) - set(items)
-        renamed = [i for i in set(items) & set(hand_items)
-                   if i not in notes and items[i] != hand_items[i]]
-        print(f"\nvs {HAND_FILE}: +{len(new_ids)} new ids, {len(renamed)} renamed, "
-              f"{len(hand_only)} hand-only")
-        if hand_only:
-            shown = sorted(hand_only)[:12]
-            print("  hand-only ids (not in dump): " + ", ".join(shown)
-                  + (" ..." if len(hand_only) > 12 else ""))
+        print(f"{prefix:<7}{count:>7}{flag}{label}")
+    if previous_count:
+        added = total - previous_count + len(missing)
+        print(f"\nvs previous {SORTED_OUT}: +{added} new IDs, {renamed} renamed, "
+              f"{len(missing)} removed")
+        if missing:
+            print("  removed IDs: " + ", ".join(sorted(missing)[:12])
+                  + (" ..." if len(missing) > 12 else ""))
 
 
-# ---- main ----------------------------------------------------------------------------------
+def save_changes(changes):
+    """Stage all changed files before replacing either one. Leave no backups."""
+    if not changes:
+        print("Both files are up to date.")
+        return
+    with tempfile.TemporaryDirectory(dir=SCRIPT_DIR) as folder:
+        for dest, data in changes.items():
+            (Path(folder) / dest.name).write_bytes(data)
+        for dest in changes:
+            (Path(folder) / dest.name).replace(dest)
+            print(f"wrote {dest.name}")
+
 
 def main():
     ap = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-pull", action="store_true",
-                    help="skip adb; just re-sort the local ae_item_map.txt")
+                    help="skip MuMu and ADB and re-sort the local ae_item_map.txt")
     ap.add_argument("--no-headers", action="store_true",
-                    help="omit '# category' headers (pure name::id, like the hand file)")
+                    help="omit category headers in 7huibjgkll.txt")
     ap.add_argument("--package", default=PACKAGE, help="game package (default: %(default)s)")
     ap.add_argument("--device-file", default=None, help="override the on-device dump path")
     args = ap.parse_args()
 
     raw = SCRIPT_DIR / RAW_OUT
-    device_file = args.device_file or f"/data/data/{args.package}/files/ae_item_map.txt"
-
-    if not args.no_pull:
-        adb_bin = find_adb()
-        serial = connect(adb_bin)
-        pull_dump(adb_bin, serial, device_file, raw)
-    if not raw.exists():
-        sys.exit(f"{raw} not found. Run without --no-pull to fetch it from the device.")
-
-    items = parse_map(raw)
-    if not items:
-        sys.exit(f"{raw} has no 'Name::id' lines -- did the in-game dump run?")
-
-    hand_path = SCRIPT_DIR / HAND_FILE
-    notes = parse_notes(hand_path)
-    hand_items = parse_map(hand_path) if hand_path.exists() else {}
-
     out = SCRIPT_DIR / SORTED_OUT
-    out.write_text(render(items, notes, with_headers=not args.no_headers), encoding="utf-8")
-    print(f"wrote {out.name} ({len(items)} items)")
-    print_summary(items, notes, hand_items)
+    old_raw = raw.read_bytes() if raw.exists() else b""
+    if args.no_pull:
+        if not old_raw:
+            sys.exit(f"{raw} missing or empty. Run without --no-pull to fetch it.")
+        data, status = old_raw, b""
+    else:
+        device_file = args.device_file or f"/data/data/{args.package}/files/{RAW_OUT}"
+        adb_bin = find_adb()
+        data, status = pull_dump(adb_bin, connect(adb_bin), device_file)
+        if not status:
+            print("No module progress available. Could not verify the device item count.")
+
+    items = parse_map(data, RAW_OUT)
+    complete = check_progress(status, len(items)) if status else False
+    old_sorted = out.read_bytes() if out.exists() else b""
+    previous = parse_map(old_sorted, SORTED_OUT) if old_sorted else {}
+    notes, missing, renamed = compare(items, previous)
+    if missing and not complete:
+        sys.exit(f"Unverified or partial dump would drop {len(missing)} previous IDs. "
+                 "Local files preserved. Refresh the in-game dump and retry.")
+
+    rendered, counts = render(items, notes, with_headers=not args.no_headers)
+    changes = {}
+    if data != old_raw:
+        changes[raw] = data
+    if rendered != old_sorted:
+        changes[out] = rendered
+    save_changes(changes)
+    print_summary(counts, len(items), len(previous), missing, renamed)
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (OSError, UnicodeError) as exc:
+        sys.exit(f"Item map error: {exc}")

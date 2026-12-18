@@ -255,6 +255,10 @@ Star Dreams Piece::177000032
 ★5ヴィクト確定十の出逢い::177000255
 ラブリと出逢う::177000256
 星の導きチケット::177000257
+星跡チケット・サザンカAS::177000258
+ツバメと出逢う::177000259
+1日1回十の出逢い::177000260
+出逢いのかけら::177000261
 Princess' Prayer Fragment::177900001
 Woodcutter's Fragment::177900002
 Destiny Token::177900003
@@ -534,6 +538,10 @@ Daily Lone Encounter::177900276
 5-Star Victor Guaranteed 10 Allies Bundle::177900277
 Encounter Lovely::177900278
 Stellar Shine Ticket::177900279
+Star Trail Ticket - Sazanca AS::177900280
+Encounter Tsubame::177900281
+Once Daily 10 Allies Bundle::177900282
+Encounter Piece::177900283
 Git::205000001
 Fish Medal::205000002
 Cat Medal::205000003
@@ -667,6 +675,7 @@ Destiny Rose::205000130
 Bloody Memory::205000131
 Bloody Memory::205000132
 Technique Point::205000133
+Bold Memory::205000134
 Solid Fuel::209000001
 Atmo Pump::209000101
 Hi-Pressure Atmo Pump::209000102
@@ -4269,6 +4278,11 @@ Fragility Charm::218001064
 [DB]Fragility Charm::218001065
 Vitality Charm::218001080
 [DB]Vitality Charm::218001081
+PWR Piece::218001200
+INT Piece::218001201
+SPD Piece::218001202
+END Piece::218001203
+SPR Piece::218001204
 Yellow Lens::221004001
 Red Lens::221004002
 Electrical Device::221004003
@@ -7339,6 +7353,7 @@ Budding Dawn Starchart::242013009
 Grim Reaper Starchart::242013010
 Demon Reaper Starchart::242013011
 Sariel Starchart::242013012
+Wakumusubi Starchart::242013013
 Dragoon Starchart::242014001
 Oberon Starchart::242014002
 Rebel Starchart::242014003
@@ -7386,6 +7401,7 @@ Sand Spirit Starchart::242016013
 Paradoxonikès Starchart::242016014
 Eureka Starchart::242016015
 Lovely Chef Starchart::242016016
+Shadow Lord Starchart::242016017
 Prthivi Starchart::242017001
 Muse Starchart::242017002
 Negotiator Starchart::242017003
@@ -7607,6 +7623,7 @@ Unut Codex::242030326
 Atlas Tome::242030327
 Budding Dawn Tome::242030328
 Sariel Treatise::242030329
+Wakumusubi Treatise::242030330
 Dragoon Tome::242030400
 Agent Tome::242030401
 Butterfly Warrior Treatise::242030402
@@ -10478,6 +10495,7 @@ Shadowcaster Proof::288300318
 Inarinokami Proof::288300319
 Sariel Proof::288300320
 Asphodelos Proof::288300321
+Wakumusubi Proof::288300322
 T. Geomancer Proof::288301001
 T. Aqua Ruler Proof::288301002
 T. Minstrel Proof::288301003
@@ -10804,6 +10822,7 @@ T. Half-Mystic Proof::288301326
 T. Grave Knight Proof::288301327
 T. Sariel Proof::288301328
 T. Asphodelos Proof::288301329
+T. Wakumusubi Proof::288301330
 Enhance Sp. Att. (Protagonist)::288302001
 Enhance Sp. Att. (Cat lover)::288302002
 Enhance Sp. Att. (Miglance Pal.)::288302003
@@ -11148,6 +11167,7 @@ E. Half-Mystic Proof::288304324
 E. Grave Knight Proof::288304325
 E. Sariel Proof::288304326
 E. Asphodelos Proof::288304327
+E. Wakumusubi Proof::288304328
 Fated Star Proof::288309999
 High Purity Quartz::295000001
 Beautiful Horn::295000002

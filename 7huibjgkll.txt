@@ -1,4 +1,4 @@
-# === Tickets & Prayer Pieces (177) -- 536 items ===
+# === Tickets & Prayer Pieces (177) -- 544 items ===
 10 Allies Bundle::177900257
 10 Allies Bundle (Alterfit)::177900231
 10 Allies Bundle (Campaign)::177900137
@@ -8,6 +8,7 @@
 1日1回ひとたびの出逢い::177000231
 1日1回ひとたびの出逢い::177000243
 1日1回ひとたびの出逢い::177000254
+1日1回十の出逢い::177000260
 3rd Anniversary Drop::177900053
 5-Star Guar. Ticket::177900107
 5-Star Guaranteed 10 Allies Bundle::177900258
@@ -91,6 +92,7 @@ Encounter Myrus::177900243
 Encounter Piece::177900216
 Encounter Piece::177900227
 Encounter Piece::177900266
+Encounter Piece::177900283
 Encounter Radica::177900260
 Encounter Ramiu::177900224
 Encounter Renri::177900153
@@ -107,6 +109,7 @@ Encounter Thillelille::177900246
 Encounter Tiramisu::177900095
 Encounter Tiramisu::177900247
 Encounter Toova::177900130
+Encounter Tsubame::177900281
 Encounter Tsukiha::177900090
 Encounter Victor::177900205
 Encounter Wenefica::177900262
@@ -159,6 +162,7 @@ New Year's Star Trail Drop::177900190
 Nilya Star Trail Drop::177900139
 Nina Star Trail Drop::177900169
 Okuninushi Star Trail Drop::177900135
+Once Daily 10 Allies Bundle::177900282
 Princess' Prayer Fragment::177000011
 Princess' Prayer Fragment::177900001
 Prophet Star Trail Drop::177900158
@@ -234,6 +238,7 @@ Star Trail Ticket - Moonlight Flower AS::177900228
 Star Trail Ticket - Noble Blossom AS::177900214
 Star Trail Ticket - Noble Specturr::177900201
 Star Trail Ticket - Rasz::177900275
+Star Trail Ticket - Sazanca AS::177900280
 Star Trail Ticket - Supurr Cat Day::177900203
 Star Trail Ticket - Suzuné::177900267
 Star Trail Ticket - Theodorus::177900234
@@ -353,6 +358,7 @@ Woodcutter's Fragment::177900002
 チルリルと出逢う::177000158
 チルリルと出逢う::177000224
 ツキハと出逢う::177000064
+ツバメと出逢う::177000259
 ティラミスと出逢う::177000073
 ティラミスと出逢う::177000225
 デューイと出逢う::177000208
@@ -389,6 +395,7 @@ Woodcutter's Fragment::177900002
 出逢いのかけら::177000194
 出逢いのかけら::177000206
 出逢いのかけら::177000244
+出逢いのかけら::177000261
 十の出逢い::177000235
 十の出逢い（CP）::177000115
 十の出逢い（異装）::177000209
@@ -466,6 +473,7 @@ Woodcutter's Fragment::177900002
 星跡チケット・エリナAS::177000207
 星跡チケット・エレノア::177000188
 星跡チケット・クチナワAS::177000195
+星跡チケット・サザンカAS::177000258
 星跡チケット・シェンファAS::177000200
 星跡チケット・ジルファニーAS::177000233
 星跡チケット・スズネー::177000245
@@ -536,7 +544,7 @@ Woodcutter's Fragment::177900002
 第3部後編CPチケット::177000079
 運命のしずく::177000026
 
-# === Currencies & Medals (205) -- 133 items ===
+# === Currencies & Medals (205) -- 134 items ===
 Active Magic Elements::205000031
 Allcosmos Fragment::205000079
 Aqua Darkbone::205000066
@@ -556,6 +564,7 @@ Blended Wisdom::205000105
 Bloody Memory::205000131
 Bloody Memory::205000132
 Blue Scale::205000080
+Bold Memory::205000134
 Bravery Manifest::205000110
 Cat Medal::205000003
 Cat Points (TBD)::205000021
@@ -4223,7 +4232,7 @@ Wonder Ring II::217040072
 Wonder Ring III::217040073
 Zephyr Necklace::217030601
 
-# === Charms (218) -- 56 items ===
+# === Charms (218) -- 61 items ===
 [DB]Alchemy Charm::218001033
 [DB]Endurance Charm::218000007
 [DB]Fragility Charm::218001065
@@ -4250,6 +4259,7 @@ Durability Charm III::218000025
 Elemental Charm I::218000014
 Elemental Charm II::218000028
 Elemental Charm III::218000029
+END Piece::218001203
 Fleet Charm I::218000032
 Fleet Charm II::218000033
 Fleet Charm III::218000034
@@ -4260,6 +4270,7 @@ Growth Charm II::218000017
 Growth Charm III::218000001
 Herbology Charm::218001030
 Hypnosis Charm::218001060
+INT Piece::218001201
 Jumpstart Charm::218001051
 Kickstart Charm::218001050
 Null Charm I::218000015
@@ -4268,6 +4279,7 @@ Null Charm III::218000031
 Protection Charm I::218000013
 Protection Charm II::218000026
 Protection Charm III::218000027
+PWR Piece::218001200
 Riches Charm I::218000018
 Riches Charm II::218000019
 Riches Charm III::218000002
@@ -4275,6 +4287,8 @@ Sage's Charm I::218000011
 Sage's Charm II::218000022
 Sage's Charm III::218000023
 Second Sight Charm::218001010
+SPD Piece::218001202
+SPR Piece::218001204
 Trapbreaker Charm::218001000
 Trapdodge Charm::218001002
 Unlock Charm::218001020
@@ -7277,7 +7291,7 @@ Young Red Laika Trio::241900568
 Yummy Small Fish::241000106
 Zomas Driver::241900556
 
-# === Class Records (242) -- 469 items ===
+# === Class Records (242) -- 472 items ===
 ???::242031501
 A.Murakumo Starchart::242012014
 Abyss Liberator Treatise::242030117
@@ -7656,6 +7670,7 @@ Sariel Starchart::242013012
 Sariel Treatise::242030329
 Sayorihime Treatise::242030024
 Seele Gnade Treatise::242030020
+Shadow Lord Starchart::242016017
 Shadow Lord Tome::242030605
 Shadowcaster Starchart::242010032
 Shadowcaster Tome::242030057
@@ -7725,6 +7740,8 @@ Venus Treatise::242030038
 Voleur Opus::242030526
 Voleur Starchart::242015015
 Völva Treatise::242030031
+Wakumusubi Starchart::242013013
+Wakumusubi Treatise::242030330
 Walkure Tome::242030315
 Warlock Tome::242020002
 Warrior Tome::242020300
@@ -9313,7 +9330,7 @@ Winged One Badge::281900076
 Wisdom Badge::281900095
 Wyrmkiller Badge::281900072
 
-# === Proofs / Power-of-X (288) -- 1876 items ===
+# === Proofs / Power-of-X (288) -- 1879 items ===
 A.Murakumo Proof::288300255
 Abyss Liberator Proof::288300116
 Abyssal Devotee Proof::288300087
@@ -9792,6 +9809,7 @@ E. Vanquisher Proof::288304194
 E. Venus Proof::288304215
 E. Voleur Proof::288304273
 E. Völva Proof::288304185
+E. Wakumusubi Proof::288304328
 E. Walkure Proof::288304163
 E. Watatsumi Proof::288304046
 E. Wenefica Proof::288304222
@@ -11041,6 +11059,7 @@ T. Vanquisher Proof::288301196
 T. Venus Proof::288301217
 T. Voleur Proof::288301275
 T. Völva Proof::288301187
+T. Wakumusubi Proof::288301330
 T. Walkure Proof::288301165
 T. Watatsumi Proof::288301046
 T. Wenefica Proof::288301224
@@ -11138,6 +11157,7 @@ Voleur Proof::288300276
 Vow of Certain Victory::288004248
 Vow of Invincibility::288106010
 Völva Proof::288300183
+Wakumusubi Proof::288300322
 Walkure Proof::288300161
 War Machine Wave::288303010
 Watatsumi Proof::288300046
