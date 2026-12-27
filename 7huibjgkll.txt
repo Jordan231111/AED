@@ -1,4 +1,4 @@
-# === Tickets & Prayer Pieces (177) -- 544 items ===
+# === Tickets & Prayer Pieces (177) -- 552 items ===
 10 Allies Bundle::177900257
 10 Allies Bundle (Alterfit)::177900231
 10 Allies Bundle (Campaign)::177900137
@@ -89,6 +89,7 @@ Encounter Mighty::177900115
 Encounter Mistrare::177900223
 Encounter Myrus::177900144
 Encounter Myrus::177900243
+Encounter Nagi::177900286
 Encounter Piece::177900216
 Encounter Piece::177900227
 Encounter Piece::177900266
@@ -117,6 +118,7 @@ Encounter Yipha (Aoife)::177900261
 Encounter Yuna::177900117
 Encounter Yuna::177900244
 Encounter Zeviro::177900273
+First Dream Ticket::177900284
 First Ticket::177000002
 First Ticket::177900254
 Fragarach Star Trail Drop::177900189
@@ -188,6 +190,7 @@ Sky Lesson's Token::177000008
 Sky Lesson's Token::177900010
 Star Dream Ticket::177900212
 Star Dream Ticket::177900233
+Star Dream Ticket::177900285
 Star Dreams Piece::177000004
 Star Dreams Piece::177000007
 Star Dreams Piece::177000009
@@ -237,6 +240,7 @@ Star Trail Ticket - Melpiphia AS::177900218
 Star Trail Ticket - Moonlight Flower AS::177900228
 Star Trail Ticket - Noble Blossom AS::177900214
 Star Trail Ticket - Noble Specturr::177900201
+Star Trail Ticket - Orleya ES::177900287
 Star Trail Ticket - Rasz::177900275
 Star Trail Ticket - Sazanca AS::177900280
 Star Trail Ticket - Supurr Cat Day::177900203
@@ -363,6 +367,7 @@ Woodcutter's Fragment::177900002
 ティラミスと出逢う::177000225
 デューイと出逢う::177000208
 トゥーヴァと出逢う::177000108
+ナギと出逢う::177000264
 ヒスメナと出逢う::177000127
 フェルミナと出逢う::177000197
 ベネディトと出逢う::177000227
@@ -396,6 +401,7 @@ Woodcutter's Fragment::177900002
 出逢いのかけら::177000206
 出逢いのかけら::177000244
 出逢いのかけら::177000261
+初夢チケット::177000262
 十の出逢い::177000235
 十の出逢い（CP）::177000115
 十の出逢い（異装）::177000209
@@ -419,6 +425,7 @@ Woodcutter's Fragment::177900002
 星の夢のかけら::177000169
 星の夢チケット::177000190
 星の夢チケット::177000211
+星の夢チケット::177000263
 星の導きのしずく::177000077
 星の導きのしずく::177000090
 星の導きのしずく::177000104
@@ -472,6 +479,7 @@ Woodcutter's Fragment::177900002
 星跡チケット・ねこの日すぺしゃる::177000180
 星跡チケット・エリナAS::177000207
 星跡チケット・エレノア::177000188
+星跡チケット・オルレイアES::177000265
 星跡チケット・クチナワAS::177000195
 星跡チケット・サザンカAS::177000258
 星跡チケット・シェンファAS::177000200
@@ -705,7 +713,7 @@ Solid Fuel::209000001
 Super Alloy Arm::209000108
 Super Alloy Drill::209000103
 
-# === Weapons (211) -- 2947 items ===
+# === Weapons (211) -- 2963 items ===
 ???::211079081
 Absorber α::211990011
 Absorber β::211990021
@@ -1435,6 +1443,22 @@ Darkheart Staff::211000741
 Darkheart Staff II::211000751
 Darkheart Sword::211010881
 Darkheart Sword II::211010891
+Dawn Ax::211030911
+Dawn Ax::211030912
+Dawn Bow::211050921
+Dawn Bow::211050922
+Dawn Fists::211060891
+Dawn Fists::211060892
+Dawn Hammer::211071001
+Dawn Hammer::211071002
+Dawn Katana::211021001
+Dawn Katana::211021002
+Dawn Lance::211040951
+Dawn Lance::211040952
+Dawn Staff::211001001
+Dawn Staff::211001002
+Dawn Sword::211011201
+Dawn Sword::211011202
 Daybreak Ax::211030391
 Daybreak Ax::211030392
 Daybreak Ax::211030393
@@ -3654,7 +3678,7 @@ Zephyranthos::211009171
 Zeviro Ax::211090650
 イヅナ演出用扇::211090550
 
-# === Accessories (217) -- 576 items ===
+# === Accessories (217) -- 579 items ===
 Active Bracelet::217020291
 Active Necklace::217030261
 Active Ring::217040291
@@ -3793,6 +3817,9 @@ Dark Gauntlets III::217020093
 Darkwreath Bracelet::217020851
 Darkwreath Necklace::217030791
 Darkwreath Ring::217040891
+Dawn Bracelet::217021231
+Dawn Necklace::217031251
+Dawn Ring::217041381
 Daybreak Bracelet::217020411
 Daybreak Bracelet::217020412
 Daybreak Bracelet::217020413
@@ -4295,7 +4322,7 @@ Unlock Charm::218001020
 Vitality Charm::218001080
 Waning Charm::218001062
 
-# === Crafting Parts (Lenses/Devices) (221) -- 1754 items ===
+# === Crafting Parts (Lenses/Devices) (221) -- 1755 items ===
 ????::221004128
 ????::221004129
 ????::221004135
@@ -4685,6 +4712,7 @@ Darkfallen Dragon Tail::221014102
 Darkshroud Core::221004193
 Data Core::221004064
 Dawn Circuit Board::221004187
+Dawn Ore::221008305
 Dawning Crystal Leaf::221012133
 Dawnsky Wing::221015060
 Daybreak Coral::221008131
@@ -7291,7 +7319,7 @@ Young Red Laika Trio::241900568
 Yummy Small Fish::241000106
 Zomas Driver::241900556
 
-# === Class Records (242) -- 472 items ===
+# === Class Records (242) -- 475 items ===
 ???::242031501
 A.Murakumo Starchart::242012014
 Abyss Liberator Treatise::242030117
@@ -7465,6 +7493,8 @@ Fortuna Treatise::242030019
 Fragarach Codex::242030136
 Fragarach Starchart::242011016
 Fraulein Opus::242030124
+Freyja Codex::242030331
+Freyja Starchart::242013014
 Futsunomitama Codex::242030230
 Futsunomitama Starchart::242012020
 Galeforce Starchart::242016010
@@ -7603,6 +7633,7 @@ Oathmaiden Starchart::242011017
 Oathmaiden Tome::242030137
 Oberon Starchart::242014002
 Oberon Treatise::242030422
+Octofighter Starchart::242013015
 Octofighter Tome::242030301
 Okaminokami Treatise::242030516
 Okuninushi Starchart::242010014
@@ -8613,10 +8644,12 @@ WARNING_ACCOUNT_CORRUPTION_Waterhold Jewel::279002114
 WARNING_ACCOUNT_CORRUPTION_Wave Jellyfish Fur::279002112
 WARNING_ACCOUNT_CORRUPTION_Wind Crystal::279002013
 
-# === Stat Badges (281) -- 715 items ===
+# === Stat Badges (281) -- 721 items ===
 [Default]::281000001
+A Lord's Duty Badge::281900170
 Acute Drill Badge::281900121
 All Attack Badge::281900005
+Ascetic's Endeavor Badge::281900175
 Attack Order Badge::281900113
 Badge: Earth Res. +6%::281737206
 Badge: Fire Res. +6%::281737106
@@ -9017,6 +9050,7 @@ Piercing Resistance Badge::281723215
 Piercing Resistance Badge::281723230
 Pirate Girl Badge::281900104
 Poison Curse Badge::281900132
+Poison Enhance Badge::281900171
 Poison Resistance Badge::281747105
 Poison Resistance Badge::281747110
 Poison Resistance Badge::281747115
@@ -9259,6 +9293,7 @@ Spurring Badge::281900085
 Star Loess Badge::281900129
 Starmaiden Badge::281900102
 Starry Shine Badge::281900155
+Stats+ (L) Badge::281900173
 Stats+ Badge::281711001
 Stats+ Badge::281711002
 Stats+ Badge::281711005
@@ -9298,9 +9333,11 @@ Thunder Attack Badge::281900149
 Thunder Type Res. Badge::281737510
 Thunder Type Res. Badge::281737515
 Tough Badge::281710199
+Twin Critical Badge::281900172
 Type Shroud Badge::281900125
 Unleashed Badge::281900103
 Unlife Badge::281900060
+Victor's Confidence Badge::281900174
 Vigorous Badge::281900135
 Vitality Badge::281900018
 Water Attack Badge::281900139
@@ -9330,7 +9367,7 @@ Winged One Badge::281900076
 Wisdom Badge::281900095
 Wyrmkiller Badge::281900072
 
-# === Proofs / Power-of-X (288) -- 1879 items ===
+# === Proofs / Power-of-X (288) -- 1884 items ===
 A.Murakumo Proof::288300255
 Abyss Liberator Proof::288300116
 Abyssal Devotee Proof::288300087
@@ -9605,6 +9642,7 @@ E. Flare Witch Proof::288304071
 E. Fortuna Proof::288304105
 E. Fragarach Proof::288304296
 E. Fraulein Proof::288304190
+E. Freyja Proof::288304329
 E. Front Runner Proof::288304102
 E. Futsunomitama Proof::288304270
 E. Galeforce Proof::288304026
@@ -9931,6 +9969,7 @@ Flare Witch Proof::288300071
 Fortuna Proof::288300107
 Fragarach Proof::288300294
 Fraulein Proof::288300188
+Freyja Proof::288300323
 Front Runner Proof::288300104
 Futsunomitama Proof::288300272
 Galeforce Proof::288300026
@@ -10308,6 +10347,7 @@ Pow. of Venom (Kata.)::288009013
 Pow. of Venom (Lan.)::288009015
 Pow. of Venom (Staff)::288009011
 Pow. of Venom (Swo.)::288009012
+Power and Weak Point Strike::288010403
 Power of Absorption::288008009
 Power of Ailing Res.::288200112
 Power of All or Nothing::288006029
@@ -10859,6 +10899,7 @@ T. Flare Witch Proof::288301071
 T. Fortuna Proof::288301107
 T. Fragarach Proof::288301298
 T. Fraulein Proof::288301192
+T. Freyja Proof::288301331
 T. Front Runner Proof::288301104
 T. Futsunomitama Proof::288301272
 T. Galeforce Proof::288301026
@@ -11199,6 +11240,7 @@ Wind Slash (Ax)::288010204
 Wind Slash (Kata.)::288010203
 Wind Slash (Swo.)::288010202
 Windburned Pain::288009202
+Wisdom and Weak Point Strike::288010404
 Wisdom of Curses::288202010
 Wolfskin Proof::288300252
 WP Strike <Guiding Light>::288010402
@@ -11370,7 +11412,7 @@ Toy Duck::450000040
 Wood Piece::450000027
 Wreath::450000034
 
-# === Hats & Headgear (452) -- 296 items ===
+# === Hats & Headgear (452) -- 299 items ===
 3 Colored Balloons::452060005
 Adameowtium Stache::452040009
 Akane-style Gorget::452050052
@@ -11401,6 +11443,7 @@ Blooming Gorget::452050068
 Blue Collar::452050010
 Blue Ribbon Bell::452050007
 Bond of Sisterhood::452050082
+Bouncy Ribbon::452010079
 Bran Stuffed Animal::452060048
 Broker's Mantle::452060050
 Bull Hat::452010002
@@ -11562,6 +11605,7 @@ Nyanglasses::452040019
 Nyit Cap::452010019
 Officer For A Day::452010052
 Origin Meownce::452040024
+Orleya-style Cape::452060091
 Otoha-Style Hairpin::452010030
 Overtly Expensive Cape::452060086
 Painter's Brush::452040001
@@ -11636,6 +11680,7 @@ Super Hero::452010057
 Suzette-style Frill::452050026
 Sweet Golden Pudding::452040023
 Synthetic Felinoid Armor::452050031
+Tabby God's Ax::452040034
 Telepath Buckle 22::452050072
 Tentacle Poncho::452060023
 Tetra Plushy::452060057
@@ -13639,7 +13684,7 @@ Sugary Quartz::961013004
 Volcanic Pepper::961012006
 Wild Pork::961014007
 
-# === Weapons (Fists) (2008) -- 443 items ===
+# === Weapons (Fists) (2008) -- 444 items ===
 Armored Claw::2008000122
 Armored Claw::2008000123
 Armored Claw::2008000124
@@ -13861,6 +13906,7 @@ Magic Rewind Clock Hand::2008000328
 Magic Rewind Clock Hand::2008000329
 Magic Rewind Clock Hand::2008000330
 Magic Rewind Clock Hand::2008000331
+Mini Dawn Sword::2008000444
 Pandora's Can::2008000111
 Pandora's Can::2008000112
 Pandora's Can::2008000113
